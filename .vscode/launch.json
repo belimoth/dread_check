@@ -5,10 +5,10 @@
 			"name": "(Windows) Launch",
 			"type": "cppvsdbg",
 			"request": "launch",
-			"program": "a:/null/build/debug/dread_check.exe",
+			"program": "a:/void/build/debug/dread_check.exe",
 			"args": [ "--debug" ],
 			"stopAtEntry": false,
-			"cwd": "a:/null/run",
+			"cwd": "a:/void/run",
 			"environment": [],
 			"logging": {
 				"moduleLoad": false
