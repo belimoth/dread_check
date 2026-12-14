@@ -5,5 +5,5 @@ a:/code/source/main.cpp
 -Wall -WX
 -Zi -FC -D DEBUG -D zed_mode_debug
 -I a:/code/include
--I a:/null/vend/include
--link main.res -libpath:a:/null/vend/lib -incremental:no -subsystem:windows -out:dread_check.exe
+-I a:/void/vend/include
+-link main.res -libpath:a:/void/vend/lib -incremental:no -subsystem:windows -out:dread_check.exe

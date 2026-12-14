@@ -6,8 +6,8 @@ set -o errexit
 use a
 cd /a
 
-PATH=$PATH:/a/null/vcpkg
+PATH=$PATH:/a/void/vcpkg
 PATH=$PATH:/a/user/msvc
-PATH=$PATH:/a/null/tool
+PATH=$PATH:/a/void/tool
 
 code . --reuse-window

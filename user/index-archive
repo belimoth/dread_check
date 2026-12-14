@@ -4,7 +4,7 @@ set -o errexit
 
 [[ $( command -v xxhsum ) ]] || { echo error: xxhsum required; exit 1; }
 
-find /a/null/data -type f -print0 | xargs -0 xxhsum | sed 's|A:/null/data||' | awk '{print "mkdir --parents /a/null/archive/data/"$2" && cp /a/null/data/"$2" /a/null/archive/data/"$2"/"$1}' | bash
-find /a/null/tool -type f -print0 | xargs -0 xxhsum | sed 's|A:/null/tool||' | awk '{print "mkdir --parents /a/null/archive/tool/"$2" && cp /a/null/tool/"$2" /a/null/archive/tool/"$2"/"$1}' | bash
-find /a/null/archive -type f | sed 's|/a/null/archive/||' > /a/null/index/archive.txt
-code --diff /a/index/archive.txt /a/null/index/archive.txt
+find /a/void/data -type f -print0 | xargs -0 xxhsum | sed 's|A:/void/data||' | awk '{print "mkdir --parents /a/void/archive/data/"$2" && cp /a/void/data/"$2" /a/void/archive/data/"$2"/"$1}' | bash
+find /a/void/tool -type f -print0 | xargs -0 xxhsum | sed 's|A:/void/tool||' | awk '{print "mkdir --parents /a/void/archive/tool/"$2" && cp /a/void/tool/"$2" /a/void/archive/tool/"$2"/"$1}' | bash
+find /a/void/archive -type f | sed 's|/a/void/archive/||' > /a/void/index/archive.txt
+code --diff /a/index/archive.txt /a/void/index/archive.txt

@@ -7,4 +7,4 @@ exit
 cd assets
 faces="px.png nx.png py.png ny.png pz.png nz.png"
 
-texassemble cube -nologo $faces -o /a/null/data/texture/sky.dds -srgbi -y
+texassemble cube -nologo $faces -o /a/void/data/texture/sky.dds -srgbi -y

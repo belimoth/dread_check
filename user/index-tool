@@ -4,5 +4,5 @@ set -o errexit
 
 [[ $( command -v xxhsum ) ]] || { echo error: xxhsum required; exit 1; }
 
-find /a/null/tool -type f -print0 | xargs -0 xxhsum | sed "s|A:/null/tool/||" > /a/null/index/tool.txt
-code --diff /a/index/tool.txt /a/null/index/tool.txt
+find /a/void/tool -type f -print0 | xargs -0 xxhsum | sed "s|A:/void/tool/||" > /a/void/index/tool.txt
+code --diff /a/index/tool.txt /a/void/index/tool.txt

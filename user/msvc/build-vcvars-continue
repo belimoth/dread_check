@@ -11,12 +11,12 @@ diff -u before.txt after.txt \
 	| sed -E 's/=/="/'       \
 	| sed -E 's/$/"/'        \
 	| sed '/^!/d'            \
-	> /a/null/msvc/vcvars.env
+	> /a/void/msvc/vcvars.env
 
 echo $PATH                    \
 	| tr ":" "\n"             \
 	| sed '/\/mingw64\/bin/Q' \
 	| tr "\n" ":"             \
-	> /a/null/msvc/vcvars-path.txt
+	> /a/void/msvc/vcvars-path.txt
 
 exit

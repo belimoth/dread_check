@@ -2,7 +2,7 @@
 
 set -o errexit
 
-cd /a/null
+cd /a/void
 
 git clone https://github.com/microsoft/vcpkg.git
 

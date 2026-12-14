@@ -5,10 +5,10 @@ set -o errexit
 [[ $( command -v xxhsum ) ]] || { echo error: xxhsum required; exit 1; }
 
 cd /z/belimoth/data/draugb/data
-mkdir --parents /a/null/index/archive
-find . -type f -print0 | xargs -0 xxhsum > /a/null/index/archive/data.txt
+mkdir --parents /a/void/index/archive
+find . -type f -print0 | xargs -0 xxhsum > /a/void/index/archive/data.txt
 
-cd /a/null/data
-find . -type f -print0 | xargs -0 xxhsum > /a/null/index/data.txt
+cd /a/void/data
+find . -type f -print0 | xargs -0 xxhsum > /a/void/index/data.txt
 
-code --diff /a/null/index/archive/data.txt /a/null/index/data.txt
+code --diff /a/void/index/archive/data.txt /a/void/index/data.txt

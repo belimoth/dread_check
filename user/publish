@@ -21,7 +21,7 @@ chan=${2:-"alpha"}
 
 #
 
-rm --recursive --force /a/null/publish/$mode
+rm --recursive --force /a/void/publish/$mode
 mkdir --parents $_
 cd $_
 
@@ -33,20 +33,20 @@ cd $_
 build release
 
 [[ $mode == "staging" ]] && {
-	cp /a/null/build/debug/dread_check.exe   ./dread_check_debug.exe
-	cp /a/null/build/profile/dread_check.exe ./dread_check_profile.exe
-	cp /a/null/vend/bin/ds5w_X64.dll         .
+	cp /a/void/build/debug/dread_check.exe   ./dread_check_debug.exe
+	cp /a/void/build/profile/dread_check.exe ./dread_check_profile.exe
+	cp /a/void/vend/bin/ds5w_X64.dll         .
 }
 
-cp /a/null/build/release/dread_check.exe  .
+cp /a/void/build/release/dread_check.exe  .
 cp /a/static/.itch.toml                    .
-cp --recursive /a/null/build/release/data ./data
+cp --recursive /a/void/build/release/data ./data
 
 #
 
 BUTLER_API_KEY=$( cat ~/desktop/system/key/butler-belimoth )
 
-butler validate /a/null/publish/$mode
+butler validate /a/void/publish/$mode
 
-[[ $mode == "staging"    ]] && butler push /a/null/publish/staging    "belimoth/dread-check-staging:windows"
-[[ $mode == "production" ]] && butler push /a/null/publish/production "belimoth/dread-check:windows"
+[[ $mode == "staging"    ]] && butler push /a/void/publish/staging    "belimoth/dread-check-staging:windows"
+[[ $mode == "production" ]] && butler push /a/void/publish/production "belimoth/dread-check:windows"
