@@ -4,10 +4,10 @@ set -o allexport
 set -o errexit
 
 use a
-cd /a
 
-PATH=$PATH:/a/void/vcpkg
-PATH=$PATH:/a/user/msvc
-PATH=$PATH:/a/void/tool
+path /a/void/vcpkg # use vcpkg
+path /a/user/msvc  # use msvc
+
+path ~/desktop/tool
 
 code . --reuse-window
