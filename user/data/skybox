@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 echo todo: output of texassemble needs to be downsized
 echo aborting...

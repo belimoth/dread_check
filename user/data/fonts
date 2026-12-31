@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 MakeSpriteFont "Consolas" /a/void/data/font/consolas_144.spritefont /FontSize:16
 

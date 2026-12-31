@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 env -u PATH > after.txt
 

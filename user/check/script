@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 [[ $( command -v shellcheck ) ]] || { echo error: shellcheck required; exit 1; }
 
